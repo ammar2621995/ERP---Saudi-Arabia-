@@ -96,7 +96,7 @@ A **cloud-based ERP platform** that provides:
 
 ## 📂 Documentation
 
-- [📘 Requirements](docs/requirements.md)
+- [📘 BRD](docs/BRD - V1.0 - Ammar Almansor.pdf)
 - [🏗️ Architecture](docs/architecture.md)
 - [📌 Use Cases](docs/use-cases.md)
 
@@ -111,18 +111,10 @@ A **cloud-based ERP platform** that provides:
 - Database: PostgreSQL / SQL Server  
 - Cloud: AWS / Azure  
 
----
-
-## 🚦 Project Status
-
-🟢 In Progress  
-
----
-
 ## 👤 Author
 
 **Ammar Almansor**  
-Software Engineer | Systems & Business Analyst  
+Software Engineer | Systems & IT Business Analyst  
 
 ---
 
